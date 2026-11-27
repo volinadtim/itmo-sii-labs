@@ -1,0 +1,3 @@
+# Keep the course inputs byte-for-byte so their documented hashes stay valid.
+/lab5/data/used_cars_UK.csv -text
+/materials/Lab5.ipynb -text
